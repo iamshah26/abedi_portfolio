@@ -43,6 +43,8 @@ Durable guidance for future sessions. Read this before changing anything. Deeper
 - Lead with what he has shipped, in plain confident sentences: "I turn ideas into live products."
 - Do not show "The Space Between" as text on the site (he finds it odd); it stays only as the internal concept name.
 - Do not write Lahore or Pakistan as his location on the site. "Remote", "worldwide" and UTC+5 are fine. The resume keeps the city.
+- Resume summary: say "4+ years of experience" with no internship remark, and do not mention Claude Code there (it stays in Skills).
+  "Forward-deployed" describes how he works with clients; it is not a job title he held.
 
 ## Links (verified from the resume PDF)
 Email haiderabedi26@gmail.com · LinkedIn https://linkedin.com/in/syed-ali-haider-abedi-09a743233 ·
