@@ -57,8 +57,8 @@ function workspaceConcept() {
   return c
 }
 
-/** Original conceptual illustration of the attendance portal: a card, a face, a gate. No product screens. */
-function attendanceConcept() {
+/** Original conceptual illustration of the workforce access platform: a card, a face, a gate. No product screens. */
+function accessConcept() {
   const [c, g] = canvas(1440, 960)
   g.fillStyle = '#f4e6cd'; g.fillRect(0, 0, 1440, 960)
   g.fillStyle = palette.espresso; g.font = `400 124px ${FONT_SERIF}`
@@ -102,7 +102,7 @@ function attendanceConcept() {
 
 /** Canvas for a project's conceptual illustration (used by WebGL exhibits and case-study pages). */
 export function drawConcept(id) {
-  return id === 'agent-workspace' ? workspaceConcept() : attendanceConcept()
+  return id === 'agent-workspace' ? workspaceConcept() : accessConcept()
 }
 
 const cache = {}

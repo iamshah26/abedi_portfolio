@@ -9,11 +9,10 @@
 export const profile = {
   name: 'Ali Haider',
   fullName: 'Syed Ali Haider Abedi',
-  role: 'Full-Stack Engineer / Product Builder',
-  roleLong: 'Frontend-focused Full-Stack Engineer · Product Builder · Co-Founder of Intevo',
-  location: 'Lahore, Pakistan',
-  proof: 'Co-founder of Intevo Pulse, AI voice agents for business calls. Built Angular software used by 5,000+ support agents.',
-  availability: 'Open to international remote engineering roles and selected collaborations.',
+  headline: 'I turn ideas into live products.',
+  tagline: 'An idea is only the start. I build the rest.',
+  proof: 'Co-founder of Intevo Pulse, where AI agents answer and place business calls. Built the Angular frontend that 5,000+ support agents work in.',
+  availability: 'Open to remote engineering roles worldwide and selected product collaborations.',
   email: 'haiderabedi26@gmail.com',
   links: {
     email: 'mailto:haiderabedi26@gmail.com',
@@ -33,10 +32,10 @@ export const contactLinks = [
 
 /** Concise, first-person story used by Chapter 05 and the static portfolio. */
 export const story = [
-  'I started in enterprise frontend engineering: large Angular applications where real-time data, security and test discipline are not optional.',
-  'Today I am a co-founder of Intevo, the company behind Intevo Pulse: AI voice agents that answer and place business calls. I build its interfaces, including the dashboard where clients monitor live calls.',
-  'At ibex I built and maintained the Angular frontend of the workspace 5,000+ support agents use for chat, social and voice. I also took Raahee, with its client, and TheXperto from idea to launch.',
-  'I care about the space between an idea and a working product: the structure, the motion and the details that make software feel considered.'
+  'I learned my craft in enterprise software: large Angular applications where real-time data, security and testing are not optional.',
+  'I am a co-founder of Intevo. Our product, Intevo Pulse, puts AI agents on the phone: they answer customers, call leads and book appointments. I built the dashboard where clients monitor those calls live.',
+  'At ibex I built and maintained the Angular frontend that 5,000+ support agents use for chat, social and voice. I was also the only engineer behind Raahee, designed, built and launched with its client.',
+  'What I enjoy most is the hard part in the middle: turning a good idea into software that people trust, one detail at a time.'
 ]
 
 export const expertise = {
@@ -44,7 +43,7 @@ export const expertise = {
   reactive: ['RxJS', 'NgRx', 'Signals', 'SignalR'],
   craft: ['Responsive application engineering', 'Real-time interfaces', 'Enterprise state management', 'Testing with Jasmine & Karma', 'SonarQube quality gates', 'GitLab CI/CD'],
   additional: ['JavaScript (ES6+)', 'Next.js', 'Vue.js', 'Nuxt.js', 'Tailwind CSS', 'Node.js / Express', 'Supabase', 'Resend', 'Vercel', 'REST APIs', 'Claude Code'],
-  statement: 'Angular and TypeScript first, and the rest of the stack when a product needs it: Next.js, Supabase and Node.js. Tested, reviewed and shipped.'
+  statement: 'Angular is my deepest skill. When a product needs more, I bring the rest: Next.js, Supabase, Node.js and deployment. Tested, reviewed, shipped.'
 }
 
 /**
@@ -57,21 +56,21 @@ export const experience = [
     period: 'Sep 2025 — Present',
     role: 'Co-Founder',
     org: 'Intevo',
-    note: 'Product and technology engineering company. Frontend engineering, product building and interface development, including the Intevo Pulse interfaces and the Intevo company site.'
+    note: 'The company behind Intevo Pulse. I built the customer dashboard, the operations dashboard, the product site and the company site.'
   },
   {
     id: 'ibex',
     period: 'May 2023 — Oct 2026',
     role: 'Analyst Software Engineer',
     org: 'ibex',
-    note: 'Angular frontend of a contact-center workspace; attendance and access-control portal; analytics dashboards; HR portal.'
+    note: 'Angular frontend of the contact-center workspace 5,000+ agents use; a nationwide workforce access platform; analytics dashboards; an HR portal.'
   },
   {
     id: 'freelance',
     period: 'Aug 2025 — Jan 2026',
     role: 'Freelance Software Engineer',
     org: 'Independent',
-    note: 'Full-stack work: designed, built and launched Raahee with its client; delivered TheXperto end to end.'
+    note: 'Two products taken live: Raahee, as the only engineer alongside its client, and TheXperto, end to end.'
   },
   {
     id: 'voltro',
@@ -84,7 +83,7 @@ export const experience = [
     id: 'comsats',
     period: 'Aug 2022',
     role: 'BS Software Engineering',
-    org: 'COMSATS University Islamabad, Lahore Campus',
+    org: 'COMSATS University Islamabad',
     note: ''
   }
 ]
@@ -111,9 +110,9 @@ export const projects = [
       { label: 'Customer dashboard', href: 'https://app.intevopulse.ai' },
       { label: 'Ops dashboard', href: 'https://ops.intevopulse.ai' }
     ],
-    overview: 'Intevo Pulse gives companies AI voice agents that answer and place business calls. The agents answer customer questions, qualify sales leads, book appointments and transfer a call to a person when one is needed.',
-    problem: 'Sales and support teams lose calls to long queues, closed hours and slow follow-up. When an AI agent takes those calls, the team also has to see what was said, what happened next and when a person should step in.',
-    responsibility: 'I co-founded the company behind Pulse and we built it as a team. My part is the interfaces: the customer dashboard, where clients monitor their live calls, the internal operations dashboard and the product website. The AI, telephony and backend infrastructure are the work of the wider Intevo team and are not claimed here.',
+    overview: 'Intevo Pulse puts AI agents on the phone for businesses. They answer customers, call sales leads, book appointments and bring in a person when one is needed.',
+    problem: 'A missed call can be a lost customer. Long queues, closed hours and slow follow-up cost sales and support teams every day. And when an AI agent takes the call, the team still has to see what was said, what happened next and when a person should step in.',
+    responsibility: 'I co-founded the company behind Pulse, and we built it as a team. My part is everything people see and use: the customer dashboard, where clients monitor their live calls, the internal operations dashboard and the product website. The AI, telephony and backend are the work of the wider Intevo team.',
     features: [
       'Inbound agents for support, bookings and after-hours calls; outbound agents for lead follow-up and campaigns.',
       'Customer dashboard where clients monitor live calls, manage agents and campaigns, and review recordings, transcripts and analytics.',
@@ -147,8 +146,8 @@ export const projects = [
     conceptNote: 'Conceptual illustration. This is an internal system at ibex, so its product name and screens are not shown.',
     image: null,
     links: [],
-    overview: 'An omnichannel workspace for contact-center agents. They handle Facebook, Instagram, WhatsApp and live voice interactions from a single screen. It is used by 5,000+ people.',
-    problem: 'Agents work many conversations at once across very different channels. New chats and calls have to appear immediately, state has to stay consistent while events stream in, and the whole interface has to meet enterprise security and quality standards.',
+    overview: 'One screen for every customer conversation. Contact-center agents handle Facebook, Instagram, WhatsApp and live voice in it, and 5,000+ of them use it.',
+    problem: 'Agents hold many conversations at once, on very different channels. Every new chat or call has to appear immediately, nothing may fall out of step while events stream in, and all of it has to meet enterprise security and quality standards.',
     responsibility: 'I built and maintained the Angular frontend as part of the engineering team at ibex, and delivered Angular interfaces for related products.',
     features: [
       'Unified agent workspace for Facebook, Instagram, WhatsApp and live voice conversations.',
@@ -185,9 +184,9 @@ export const projects = [
     accent: '#f0923a',
     image: '/images/products/raahee.webp',
     links: [{ label: 'raahee.pk', href: 'https://raahee.pk' }],
-    overview: 'Raahee describes itself as Pakistan\'s tourism operating system: a group-tour marketplace connecting travellers with verified tour operators, with transparent pricing and bookable departures.',
-    problem: 'Group trips in Pakistan are still commonly arranged through social-media messages, with advance payments sent to operators travellers cannot verify and little visibility once a trip departs.',
-    responsibility: 'I was the only engineer on the project. I worked directly with the client to design, build and launch the platform: product design, user experience, application implementation, booking workflows and integrations. When a native app did not fit, I proposed and built web-based live location sharing instead, then kept monitoring live bookings and fixing production issues after launch.',
+    overview: 'Raahee lets travellers book group tours with verified operators, at clear prices. It is a full travel marketplace, from trip discovery and booking to digital tickets and live trip tracking.',
+    problem: 'Group trips in Pakistan are still commonly arranged through social-media messages. Travellers send advance payments to operators they cannot verify, and have little visibility once the trip departs.',
+    responsibility: 'I was the only engineer. Working directly with the client, I designed, built and launched the whole platform: product design, user experience, application, booking workflows and integrations. When a native app did not fit, I proposed and built live location sharing on the web instead. After launch I kept monitoring live bookings and fixing production issues.',
     features: [
       'Trip discovery by destination and date.',
       'Verified tour-operator profiles and an operator partner path.',
@@ -218,11 +217,11 @@ export const projects = [
     kicker: 'Services platform',
     org: 'Freelance project',
     period: 'Aug 2025 — Jan 2026',
-    role: 'Builder — user experience, booking flow, automated email, deployment',
+    role: 'Built and launched end to end — design, booking flow, automated email, deployment',
     accent: '#f7eedf',
     image: '/images/products/thexperto.webp',
     links: [{ label: 'thexperto.com', href: 'https://thexperto.com' }],
-    overview: 'TheXperto is an on-demand home-services product. Customers book laundry, dishwashing and ironing online, and a vetted university student is assigned to the job.',
+    overview: 'TheXperto makes help at home bookable online. Customers order laundry, dishwashing or ironing online, and a vetted university student is assigned to the job.',
     problem: 'Household help is usually arranged informally. The product needed a simple path from choosing a service to a confirmed, prepaid booking, plus a separate path for students who want to work.',
     responsibility: 'I built and launched the product end to end: the user experience, the booking flow, automated emails and deployment.',
     features: [
@@ -255,9 +254,9 @@ export const projects = [
     accent: '#d98e48',
     image: '/images/products/intevo.webp',
     links: [{ label: 'theintevo.com', href: 'https://theintevo.com' }],
-    overview: 'Intevo is a product and technology engineering company. It builds its own products, including Intevo Pulse, and engineers AI, software and digital platforms for businesses.',
+    overview: 'Intevo builds its own products and engineers AI, software and digital platforms for other businesses. Intevo Pulse is one of them.',
     problem: 'A young product company has to do two things at once: build products of its own and earn trust as an engineering partner.',
-    responsibility: 'As a co-founder I combine frontend engineering, product building, interface development and technical collaboration. I delivered the Intevo company website and the Intevo Pulse interfaces.',
+    responsibility: 'As a co-founder I work on both sides: the engineering and the product decisions behind it. I delivered the Intevo company website and the Intevo Pulse interfaces.',
     features: [
       'Company website presenting Intevo\'s products, services and engagement models.',
       'Intevo Pulse, the company\'s AI voice product (see its own case study).'
@@ -275,9 +274,9 @@ export const projects = [
     stack: ['Next.js', 'TypeScript', 'Vue.js']
   },
   {
-    id: 'attendance-portal',
+    id: 'workforce-access',
     index: '06',
-    title: 'Attendance Portal',
+    title: 'Workforce Access Platform',
     kicker: 'Access control · ibex',
     org: 'ibex',
     period: 'May 2023 — Oct 2026',
@@ -287,11 +286,11 @@ export const projects = [
     conceptNote: 'Conceptual illustration. This is an internal system at ibex, so its product name and screens are not shown.',
     image: null,
     links: [],
-    overview: 'An attendance and access-control portal used across Pakistan. It brings RFID cards, face recognition, Hikvision devices and turnstiles together in one web interface.',
-    problem: 'Attendance starts at a door: a card, a face, a turnstile. The people who manage it need those different devices to make sense in one place.',
+    overview: 'A nationwide platform for attendance and site access. It brings RFID cards, face recognition, Hikvision devices and turnstiles together in one web interface.',
+    problem: 'Attendance starts at a door: a card, a face, a turnstile. Across many sites, the people responsible need every one of those devices to tell the same story in one place.',
     responsibility: 'I worked on the frontend as part of the engineering team at ibex. The devices, their integration on the server and the infrastructure are the work of the wider team.',
     features: [
-      'Attendance from RFID cards and face scans in one portal.',
+      'Attendance from RFID cards and face scans in one platform.',
       'Interfaces for access control with Hikvision devices and turnstiles.'
     ],
     challenges: [
@@ -302,7 +301,7 @@ export const projects = [
       'Angular and TypeScript frontend, connected to REST APIs with the backend team.'
     ],
     outcomes: [
-      'The portal is used for attendance across Pakistan.'
+      'The platform records attendance for sites across Pakistan.'
     ],
     stack: ['Angular', 'TypeScript', 'REST APIs', 'RFID', 'Face recognition', 'Hikvision']
   }
@@ -322,16 +321,16 @@ export const atAGlance = {
     { label: 'Backend', value: 'Supabase (PostgreSQL, authentication), Node.js, Express, Resend, Vercel' },
     { label: 'AI tooling', value: 'Claude Code, used at ibex and on freelance work' },
     { label: 'Quality', value: 'Jasmine, Karma, Jest, SonarQube, GitLab CI/CD' },
-    { label: 'Based in', value: 'Lahore, Pakistan · PKT (UTC+5)' },
-    { label: 'Looking for', value: 'International remote engineering roles and selected collaborations' },
+    { label: 'Works', value: 'Remotely, with teams worldwide (UTC+5)' },
+    { label: 'Looking for', value: 'Remote engineering roles and selected product collaborations' },
     { label: 'Education', value: 'BS Software Engineering, COMSATS University Islamabad (2022)' },
     { label: 'Languages', value: 'Urdu (native), English (professional working proficiency)' }
   ],
   highlights: [
-    'Co-founded Intevo Pulse with the team: live AI voice agents that answer and place business calls. Built the dashboard where clients monitor live calls, the Ops dashboard and the product site.',
-    'Built and maintained the Angular frontend of an omnichannel agent workspace at ibex, used by 5,000+ support agents.',
-    'Worked on the frontend of an attendance portal used across Pakistan, with RFID, face recognition and turnstiles.',
-    'Full-stack: designed, built and launched Raahee as the only engineer (30 verified tour operators) and delivered TheXperto (20+ orders).',
+    'Co-founded Intevo Pulse, a live product whose AI agents answer and place business calls. Built the dashboard where clients monitor those calls, the Ops dashboard and the product site.',
+    'Built and maintained the Angular frontend that 5,000+ support agents at ibex use to run chat, social and voice from one screen.',
+    'Worked on the frontend of a nationwide workforce access platform: RFID, face recognition and turnstiles.',
+    'Took two products live: Raahee, as the only engineer (30 verified tour operators), and TheXperto (20+ orders).',
   ]
 }
 

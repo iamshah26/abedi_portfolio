@@ -4,7 +4,7 @@
     <div class="stage-grain" :class="{ on: mobile }" aria-hidden="true"></div>
 
     <main id="journey" class="track" ref="track" :style="{ height: trackHeight }">
-      <h1 class="sr-only">Ali Haider — Full-Stack Engineer and Product Builder. The Space Between, an interactive portfolio.</h1>
+      <h1 class="sr-only">Ali Haider — Full-Stack Engineer and Co-Founder of Intevo Pulse. Interactive portfolio.</h1>
       <p class="sr-only">
         An interactive 3D journey. Scroll to move through it, or use the menu to jump to a chapter or open a case study directly.
       </p>

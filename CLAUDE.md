@@ -21,8 +21,8 @@ Durable guidance for future sessions. Read this before changing anything. Deeper
   Use past tense for ibex work. Ali is Co-Founder of Intevo (Sep 2025 — Present, per the resume).
 - **Raahee** is a freelance project delivered **with the client** (resume wording), not Ali's own product.
 - **Never publish the names of ibex products or their clients** (Ali asked, Dec 2026). Describe the work instead: "Agent
-  Workspace", "Attendance Portal", "an electricity utility". Same for the internship projects at Voltro. Ali worked on the
-  frontend of the attendance portal (RFID, face recognition, Hikvision, turnstiles, used across Pakistan; told by Ali).
+  Workspace", "Workforce Access Platform", "an electricity utility". Same for the internship projects at Voltro. Ali worked on the
+  frontend of that platform (attendance; RFID, face recognition, Hikvision, turnstiles, used across Pakistan; told by Ali).
 - The resume is a general, one-page CV (label: "PDF · 1 page"). Edit `resume/resume.html`, then run
   `node scripts/build-resume.mjs`. Keep one column, standard headings, "title, then date" lines and no icons: ATS parsers
   read the text layer in order. Certifications come from it
@@ -34,10 +34,15 @@ Durable guidance for future sessions. Read this before changing anything. Deeper
   Ali delivered Pulse's client app, Ops dashboard and product site; do NOT claim the AI/telephony/backend.
 - Verified numbers only: 5,000+ agents on the workspace; utility analytics across millions of customers;
   Raahee 30 verified operators; TheXperto 20+ orders; supported 3–4 interns at Voltro.
-- The Agent Workspace and Attendance Portal visuals are **labelled conceptual illustrations** (`conceptArt.js`).
+- The Agent Workspace and Workforce Access Platform visuals are **labelled conceptual illustrations** (`conceptArt.js`).
 - Portrait: `public/images/profile.jpeg` (real photograph supplied by Ali, white background, 810×1080),
   cropped to head and shoulders and lightly desaturated in Chapter 05 and the static page. The old
   `public/profile.png` (AI-generated) is no longer used.
+
+## Copy rules (Ali, Dec 2026)
+- Lead with what he has shipped, in plain confident sentences: "I turn ideas into live products."
+- Do not show "The Space Between" as text on the site (he finds it odd); it stays only as the internal concept name.
+- Do not write Lahore or Pakistan as his location on the site. "Remote", "worldwide" and UTC+5 are fine. The resume keeps the city.
 
 ## Links (verified from the resume PDF)
 Email haiderabedi26@gmail.com · LinkedIn https://linkedin.com/in/syed-ali-haider-abedi-09a743233 ·

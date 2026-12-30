@@ -222,7 +222,7 @@ try {
       check('prerendered /work/raahee/ has its own title, canonical and OG image', html.includes('<title>Raahee — case study · Ali Haider') && html.includes('rel="canonical"') && html.includes('og:image') && html.includes('application/ld+json'))
       const sm = await page.goto(BASE + 'sitemap.xml')
       const xml = sm.status() === 200 ? await sm.text() : ''
-      check('sitemap.xml lists all case studies', ['raahee', 'intevo-pulse', 'agent-workspace', 'thexperto', 'intevo', 'attendance-portal'].every(id => xml.includes(`/work/${id}/`)))
+      check('sitemap.xml lists all case studies', ['raahee', 'intevo-pulse', 'agent-workspace', 'thexperto', 'intevo', 'workforce-access'].every(id => xml.includes(`/work/${id}/`)))
     } else console.log('SKIP  prerendered pages (dev server; run against vite preview)')
     await page.close()
   }

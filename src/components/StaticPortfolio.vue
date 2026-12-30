@@ -7,12 +7,12 @@
 
     <header class="s-hero">
       <div class="s-hero-text">
-        <p class="mono kicker">The Space Between — a portfolio</p>
+        <p class="mono kicker">Full-Stack Engineer &amp; Co-Founder</p>
         <h1 class="display s-name">ALI HAIDER</h1>
-        <p class="display s-role">{{ profile.role }}</p>
-        <p class="s-line serif-italic">The space between an idea and a working product.</p>
+        <p class="display s-role">{{ profile.headline }}</p>
+        <p class="s-line serif-italic">{{ profile.tagline }}</p>
         <p class="s-where">{{ profile.proof }}</p>
-        <p class="s-where">{{ profile.roleLong }}. Based in {{ profile.location }}.</p>
+        <p class="s-where">{{ profile.availability }}</p>
       </div>
       <figure v-if="stillOk" class="s-still">
         <img :src="stillSrc" alt="Rendered still of The Impossible Fold, a ring of slender gold blades and the portfolio's signature sculpture" width="1600" height="1000" @error="stillOk = false" />

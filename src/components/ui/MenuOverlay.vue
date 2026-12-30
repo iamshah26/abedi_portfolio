@@ -12,7 +12,7 @@
     >
       <div class="menu-inner">
         <nav class="menu-primary" aria-label="Journey chapters">
-          <p class="mono menu-kicker">The Space Between</p>
+          <p class="mono menu-kicker">Explore</p>
           <ol>
             <li v-for="(item, i) in primary" :key="item.id" :style="{ '--i': i }">
               <a :href="`#/${item.id}`" @click.prevent="go(item.id)">

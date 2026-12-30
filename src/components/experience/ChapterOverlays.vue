@@ -2,11 +2,11 @@
   <div class="overlays" :class="{ ready, mobile, daylight: frame.porcelain > 0.6 }">
     <!-- 01 Arrival -->
     <section class="arrival" :style="gate(-1, 0, 0.075, 0.11)" :aria-hidden="vis(-1, 0, 0.075, 0.11) ? null : 'true'">
-      <p class="mono kicker" :style="fade(-1, 0, 0.075, 0.11)">The Space Between — a portfolio</p>
-      <p class="role display" :style="fade(-1, 0, 0.075, 0.11)" aria-label="Full-stack engineer and product builder">
+      <p class="mono kicker" :style="fade(-1, 0, 0.075, 0.11)">Full-Stack Engineer &amp; Co-Founder</p>
+      <p class="role display" :style="fade(-1, 0, 0.075, 0.11)" :aria-label="profile.headline">
         <template v-for="(word, w) in roleWords" :key="w"><span class="word" aria-hidden="true"><span v-for="(ch, i) in word.chars" :key="i" class="ch" :style="{ '--d': `${0.6 + (word.offset + i) * 0.022}s` }">{{ ch }}</span></span>{{ ' ' }}</template>
       </p>
-      <p class="where" :style="fade(-1, 0, 0.075, 0.11)">{{ profile.proof }}<br />Lahore, Pakistan. Open to remote roles worldwide.</p>
+      <p class="where" :style="fade(-1, 0, 0.075, 0.11)">{{ profile.proof }}<br />Open to remote roles worldwide.</p>
       <div class="arrival-actions" :inert="vis(-1, 0, 0.075, 0.11) ? null : true">
         <button type="button" class="btn-gold" :style="fade(-1, 0, 0.075, 0.11)" @click="$emit('navigate', 'work')">See the work <span aria-hidden="true">→</span></button>
         <button type="button" class="btn-glass glass glass-pill" :style="fade(-1, 0, 0.075, 0.11)" @click="$emit('navigate', 'contact')">Get in touch</button>
@@ -19,7 +19,7 @@
 
     <!-- Identity line -->
     <p class="identity serif-italic" :style="fade(0.11, 0.135, 0.19, 0.22)">
-      The space between an idea<br v-if="mobile" /> and a working product.
+      An idea is only the start.<br v-if="mobile" /> I build the rest.
     </p>
 
     <!-- 02 Transformation: kinetic statements -->
@@ -28,7 +28,7 @@
         <span v-if="line.serif" class="serif-italic">{{ line.serif }}</span> {{ line.text }}
       </p>
     </div>
-    <p class="sr-only">Abstract ideas, folded into structure, made into working products.</p>
+    <p class="sr-only">Rough ideas, engineered with care, shipped as real products.</p>
 
     <!-- Selected Work title -->
     <h2 class="work-title display" :style="workTitleStyle">Selected Work</h2>
@@ -125,7 +125,7 @@
         <ClientOffer class="final-offer" compact />
         <ContactLinks variant="light" />
       </div>
-      <p class="mono colophon" :style="fade(0.965, 0.99, 2, 3)">© 2026 {{ profile.fullName }} · Lahore · Built with Vue, Three.js and GSAP</p>
+      <p class="mono colophon" :style="fade(0.965, 0.99, 2, 3)">© 2026 {{ profile.fullName }} · Built with Vue, Three.js and GSAP</p>
     </section>
 
     <!-- Seam wipe: an amber line sweeps across at every chapter change -->
@@ -184,11 +184,11 @@ const fade = (a, b, c, d) => {
 /** Visibility only, for sections whose children carry their own fade. */
 const gate = (a, b, c, d) => ({ visibility: win(a, b, c, d) < 0.01 ? 'hidden' : 'visible' })
 let offset = 0
-const roleWords = 'FULL-STACK ENGINEER / PRODUCT BUILDER'.split(' ').map(word => { const w = { chars: [...word], offset }; offset += word.length + 1; return w })
+const roleWords = profile.headline.toUpperCase().split(' ').map(word => { const w = { chars: [...word], offset }; offset += word.length + 1; return w })
 const kinetic = [
-  { serif: 'Abstract', text: 'ideas,' },
-  { serif: '', text: 'folded into structure,' },
-  { serif: 'made into', text: 'working products.' }
+  { serif: 'Rough', text: 'ideas,' },
+  { serif: '', text: 'engineered with care,' },
+  { serif: 'shipped as', text: 'real products.' }
 ]
 const kineticWindows = [[0.19, 0.215, 0.26, 0.285], [0.275, 0.3, 0.335, 0.36], [0.35, 0.37, 0.41, 0.435]]
 function kineticStyle(i) {
@@ -236,7 +236,7 @@ function finalWordStyle(i) {
 
 /* Arrival */
 .arrival { position: absolute; left: var(--gutter); bottom: clamp(56px, 9vh, 96px); max-width: min(46ch, 90vw); }
-.role { font-size: clamp(1.25rem, 0.7rem + 1.9vw, 2.6rem); font-weight: 300; line-height: 1.1; letter-spacing: 0.02em; }
+.role { text-wrap: balance; font-size: clamp(1.35rem, 0.75rem + 2.2vw, 3.1rem); font-weight: 300; line-height: 1.1; letter-spacing: 0.02em; }
 .word { display: inline-block; white-space: nowrap; }
 .ch { display: inline-block; opacity: 0; transform: translateY(0.5em); }
 .ready .ch { animation: chIn 0.9s var(--ease-out) forwards; animation-delay: var(--d); }
@@ -381,7 +381,8 @@ function finalWordStyle(i) {
 .mobile .hud .chapter { display: none; }
 /* Small phones: keep the type clear of the sculpture and the name wall */
 @media (max-height: 700px) and (max-width: 500px) {
-  .arrival .kicker, .final-note { display: none; }
+  .final-note { display: none; }
+  .arrival .kicker { margin-bottom: 10px; }
   .mobile .final-title { font-size: clamp(1.5rem, 8vw, 2rem); margin-bottom: 14px; }
 }
 
@@ -414,7 +415,8 @@ function finalWordStyle(i) {
 /* Short landscape screens (phones held sideways) */
 @media (max-height: 520px) and (orientation: landscape) {
   .arrival { bottom: 64px; }
-  .arrival .kicker, .where, .cue { display: none; }
+  .where, .cue { display: none; }
+  .arrival .kicker { margin-bottom: 8px; }
   .arrival-actions { margin-top: 12px; }
   .role { font-size: 1rem; }
   .caption { margin-top: -120px; padding: 16px 20px; }
